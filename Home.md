@@ -1,8 +1,6 @@
 Welcome to the SassyFixxeChat wiki!
 To get started clone the project then you will have to install the following 
-nodejs 
-nodejs dependencies/packages- install using "npm install  
-required dependencies:ejs,socket.io,uuid,express 
+nodejs(program/application),nodejs dependencies/packages- install using "npm install" required dependencies:ejs,socket.io,uuid,express 
 
 
 after you install required dependencies you can launch the website video/text chat included with the main.js file 
