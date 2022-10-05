@@ -1,3 +1,1 @@
-The major features hoping to implement are here
-1.peer based screen sharing
-2.dynamic portions non static
+To update Sassychat please use git pull or download our source code with the latest zip
